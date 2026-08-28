@@ -1,5 +1,7 @@
 # Brainfork Snake
 
+# Try this jerk yourself: https://lucasli1337unknown.github.io/BrainfreakSnakeGame/
+
 A tiny Snake game for GitHub Pages.
 
 - index.html: game display, controls, and Brainfuck interpreter
