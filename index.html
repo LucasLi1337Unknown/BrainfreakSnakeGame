@@ -99,7 +99,7 @@ function reset(){
   snake=[{x:10,y:10},{x:9,y:10},{x:8,y:10}];
   dir={x:1,y:0};nextDir={x:1,y:0};score=0;alive=true;
   scoreEl.textContent="0";statusEl.textContent="Running";placeFood();draw();
-  timer=setInterval(step,120);
+  timer=setInterval(step,300);
 }
 function setDir(x,y){if(!alive)return;if(x===-dir.x&&y===-dir.y)return;nextDir={x,y}}
 addEventListener("keydown",e=>{
